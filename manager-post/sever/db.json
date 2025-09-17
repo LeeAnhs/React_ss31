@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "ádsadad",
+      "image": "https://i.imgur.com/1Q9Z1Zm.png",
+      "content": "Nội dung bài viết về State trong ReactJS...",
+      "status": "Đã xuất bản",
+      "createdAt": "04/03/2024"
+    },
+    {
+      "id": 2,
+      "title": "Tổng quan về ReactJS",
+      "image": "https://i.imgur.com/1Q9Z1Zm.png",
+      "content": "Nội dung bài viết tổng quan về ReactJS...",
+      "status": "Đã xuất bản",
+      "createdAt": "03/03/2024"
+    },
+    {
+      "title": "Lê Xuân Ahs",
+      "image": "sldkfjkdfkjl",
+      "content": "Cakdjr",
+      "status": "Đã xuất bản",
+      "createdAt": "17/09/2025",
+      "id": 3
+    }
+  ]
+}
